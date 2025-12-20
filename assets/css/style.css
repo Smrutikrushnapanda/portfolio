@@ -14451,7 +14451,7 @@ header.header-full-width.header--sticky.sticky {
 }
 
 @media (min-width: 1500px) {
-  .banner-one-main-wrapper .banner-right-content .banner-big-text-1 {
+  .banner-one-main-wrapper .banner-right-content .786{
     font-size: 90px;
   }
 }
@@ -19784,25 +19784,31 @@ section.clients-testimonial-area {
 
 @media only screen and (min-width: 1200px) and (max-width: 1599px) {
   .banner-one-main-wrapper .banner-right-content img {
-    margin-right: 0;
-  }
+    max-width: 682px;
+    height: auto;
+    object-fit: contain;
+}
 }
 
-@media only screen and (max-width: 1199px) {
+@media (max-width: 1199px) {
   .banner-one-main-wrapper .banner-right-content img {
-    margin-right: 0;
+    max-width: 600px;
   }
 }
 
 @media only screen and (min-width: 768px) and (max-width: 991px) {
   .banner-one-main-wrapper .banner-right-content img {
     margin: auto;
+        max-width: 520px;
+
   }
 }
 
 @media only screen and (max-width: 767px) {
   .banner-one-main-wrapper .banner-right-content img {
     margin: auto;
+        max-width: 420px;
+
   }
 }
 
